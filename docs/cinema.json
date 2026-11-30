@@ -2,7 +2,7 @@
   "source": "ingresso.com",
   "cidade": "Curitiba",
   "cidade_id": "18",
-  "gerado_em": "2026-11-30T02:48:09.335823+00:00",
+  "gerado_em": "2026-11-30T12:34:05.938461+00:00",
   "data_sessoes": "2026-11-30",
   "filmes_em_cartaz": [
     {
@@ -281,21 +281,6 @@
       "url_compra": "https://checkout.ingresso.com/?sessionId=87798415&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
-      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
-      "filme_id": "29919",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
-      "cinema_id": "1670",
-      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
-      "endereco": "Rua Francisco Derosso",
-      "bairro": "Xaxim",
-      "horario": "20:30",
-      "data": "2026-11-30",
-      "sala": "Sala 02",
-      "tipo": "Normal, Dublado",
-      "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87798571&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
-    },
-    {
       "filme": "Entrando Numa Grande Fria",
       "filme_id": "30651",
       "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
@@ -339,36 +324,6 @@
       "tipo": "Normal, Nacional",
       "idioma": "",
       "url_compra": "https://checkout.ingresso.com/?sessionId=87798491&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
-    },
-    {
-      "filme": "Pecadora",
-      "filme_id": "31318",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
-      "cinema_id": "1670",
-      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
-      "endereco": "Rua Francisco Derosso",
-      "bairro": "Xaxim",
-      "horario": "21:30",
-      "data": "2026-11-30",
-      "sala": "Sala 03",
-      "tipo": "Normal, Nacional",
-      "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87798482&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
-    },
-    {
-      "filme": "Eu Sou O Rocky",
-      "filme_id": "32254",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
-      "cinema_id": "1670",
-      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
-      "endereco": "Rua Francisco Derosso",
-      "bairro": "Xaxim",
-      "horario": "21:00",
-      "data": "2026-11-30",
-      "sala": "Sala 01",
-      "tipo": "Normal, Dublado",
-      "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87798512&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
