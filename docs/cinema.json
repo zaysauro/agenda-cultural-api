@@ -2,37 +2,22 @@
   "source": "ingresso.com",
   "cidade": "Curitiba",
   "cidade_id": "18",
-  "gerado_em": "2026-12-01T21:41:11.166752+00:00",
-  "data_sessoes": "2026-12-01",
+  "gerado_em": "2026-12-02T17:05:21.429399+00:00",
+  "data_sessoes": "2026-12-02",
   "filmes_em_cartaz": [
     {
-      "id_ingresso": "1819",
-      "titulo": "Spartacus",
-      "titulo_original": "Spartacus",
-      "sinopse": "Um escravo chamado Spartacus lidera uma revolta contra uma escola de gladiadores. A rebelião se espalha pela Península Italiana, e o Senador Gracchus planeja que o Comandante Marcus Publius lidere um ataque contra os escravos. Quando Glabrus é derrotado, seu mentor, o general Marcus Licinius Crassus, lidera seu próprio exército contra a revolta. Spartacus e sua tropa têm que ir para o norte e enfrentar o Império Romano. Baseado no romance de Howard Fast. \r\nO gênio de Kubrick brilha no filme, apesar de ter substituído outro diretor e não ter controle completo do filme.  Eu sou Spartacus  é o momento que muitos na plateia jamais vão esquecer.\r\n",
-      "duracao": "195",
-      "classificacao": "Verifique a Classificação",
-      "generos": [
-        "Aventura",
-        "Biografia",
-        "Drama"
-      ],
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/spartacus/e206efd3-4391-49c5-82af-09cf8c0af957.webp",
-      "url": "https://www.ingresso.com/filme/spartacus?city=curitiba&partnership=ingresso.com&ing_source=api&ing_medium=link-filme&ing_campaign=ingresso.com&ing_content=spartacus"
-    },
-    {
-      "id_ingresso": "11021",
-      "titulo": "A Escolha Perfeita 2",
-      "titulo_original": "Pitch Perfect 2",
-      "sinopse": "As Barden Bellas estão de volta para conquistar o mundo. O grupo das adoráveis meninas desajustadas está de volta com uma única coisa em comum: a melodia mágica que fazem quando estão juntas como uma só unidade, misturadas e arranjadas como nunca antes. Mais de três anos se passaram desde que as Bellas trouxeram suas vozes marcantes, estilo e atitude para se tornar o primeiro grupo feminino a vencer o título nacional. Mas quando são banidas após um escândalo que ameaça destruir seu último ano em Barden, as campeãs temem que desta vez percam sua harmonia para sempre. Com apenas uma única chance para salvar seu legado, as Bellas devem lutar pelo direito de ganhar o Campeonato Mundial de A Cappella em Copenhagem. E enquanto brigam para equilibrar as pressões da dominação musical com sua angústia, o poder da amizade do grupo é o único guia na busca pela voz e pela força necessária para ganhar o Campeonato.",
-      "duracao": "115",
+      "id_ingresso": "30636",
+      "titulo": "100 Dias",
+      "titulo_original": "100 Dias",
+      "sinopse": "Sozinho em um pequeno barco, Amyr Klink desafia o Atlântico Sul a remo e escreve uma história que nunca havia sido tentada. A travessia entre a África e o Brasil se transforma em uma batalha contra o medo, a solidão e os próprios limites. Enquanto o corpo resiste ao mar, a mente enfrenta memórias, conflitos familiares e escolhas que moldaram quem ele é. Mais do que cruzar um oceano, Amyr precisa atravessar a si mesmo. ",
+      "duracao": "116",
       "classificacao": "12 anos",
       "generos": [
-        "Comédia",
-        "Musical"
+        "Aventura",
+        "Drama"
       ],
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/a-escolha-perfeita-2/747c8749-ef8d-4b95-affd-424a33996176.webp",
-      "url": "https://www.ingresso.com/filme/a-escolha-perfeita-2?city=curitiba&partnership=ingresso.com&ing_source=api&ing_medium=link-filme&ing_campaign=ingresso.com&ing_content=a-escolha-perfeita-2"
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/100-dias/566367c3-5e8b-4330-b1c9-57cf7faca732.webp",
+      "url": "https://www.ingresso.com/filme/100-dias?city=curitiba&partnership=ingresso.com&ing_source=api&ing_medium=link-filme&ing_campaign=ingresso.com&ing_content=100-dias"
     },
     {
       "id_ingresso": "33331",
@@ -76,6 +61,19 @@
       ],
       "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/as-novas-desventuras-de-cliff-booth/be9a6875-005c-4a97-abca-0ab13420ffc7.webp",
       "url": "https://www.ingresso.com/filme/as-novas-desventuras-de-cliff-booth?city=curitiba&partnership=ingresso.com&ing_source=api&ing_medium=link-filme&ing_campaign=ingresso.com&ing_content=as-novas-desventuras-de-cliff-booth"
+    },
+    {
+      "id_ingresso": "32597",
+      "titulo": "Cavalo Selvagem Nove",
+      "titulo_original": "Wild Horse Nine",
+      "sinopse": "Pouco antes do golpe de Estado no Chile em 1973, dois agentes da CIA são enviados de Santiago para a Ilha de Páscoa em uma missão de teste de confiança. Entre as famosas estátuas que são o marco da ilha, conhecidas como muais, eles enfrentam passados sombrios e conspirações, enquanto o envolvimento de um dos agentes com estudantes rebeldes ameaça arruinar a viagem. Uma afiada combinação de thriller político, drama existencial e comédia sombria.",
+      "duracao": "116",
+      "classificacao": "16 anos",
+      "generos": [
+        "Drama"
+      ],
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/cavalo-selvagem-nove/0028ed8d-72cf-472f-a740-1c5037f245f2.webp",
+      "url": "https://www.ingresso.com/filme/cavalo-selvagem-nove?city=curitiba&partnership=ingresso.com&ing_source=api&ing_medium=link-filme&ing_campaign=ingresso.com&ing_content=cavalo-selvagem-nove"
     }
   ],
   "cinemas": [
@@ -218,11 +216,41 @@
       "endereco": "AV. REPUBLICA ARGENTINA",
       "bairro": "Portão",
       "horario": "18:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Cine Guarani",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87756238&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87756566&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Tudo Pode Ser Visto",
+      "filme_id": "34336",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/tudo-pode-ser-visto/82b70eb3-082e-4f6e-9bca-2a845a83865c.webp",
+      "cinema_id": "1612",
+      "cinema": "Cine Guarani",
+      "endereco": "AV. REPUBLICA ARGENTINA",
+      "bairro": "Portão",
+      "horario": "15:25",
+      "data": "2026-12-02",
+      "sala": "Cine Guarani",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757666&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
+    },
+    {
+      "filme": "Eu Sou O Rocky",
+      "filme_id": "32254",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "cinema_id": "1518",
+      "cinema": "Cine Passeio",
+      "endereco": "R. Riachuelo",
+      "bairro": "Centro",
+      "horario": "16:15",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87778966&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Cavalo Selvagem Nove",
@@ -233,11 +261,56 @@
       "endereco": "R. Riachuelo",
       "bairro": "Centro",
       "horario": "19:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87779135&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=cavalo-selvagem-nove"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87778968&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=cavalo-selvagem-nove"
+    },
+    {
+      "filme": "Yellow Cake",
+      "filme_id": "33231",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/yellow-cake/bbd403b0-9c1c-4450-be86-3f5791f98934.webp",
+      "cinema_id": "1518",
+      "cinema": "Cine Passeio",
+      "endereco": "R. Riachuelo",
+      "bairro": "Centro",
+      "horario": "14:15",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87782354&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=yellow-cake"
+    },
+    {
+      "filme": "A Terra Do Meu Pai",
+      "filme_id": "33331",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/a-terra-do-meu-pai/8b720f07-03ac-42ba-9091-c4cf1300e892.webp",
+      "cinema_id": "1518",
+      "cinema": "Cine Passeio",
+      "endereco": "R. Riachuelo",
+      "bairro": "Centro",
+      "horario": "15:20",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87779266&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-terra-do-meu-pai"
+    },
+    {
+      "filme": "Josephine - Fragmentos De Um Crime",
+      "filme_id": "34108",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/josephine-fragmentos-de-um-crime/5a470ea3-3696-4c58-8ba6-6bf9d3a3feba.webp",
+      "cinema_id": "1518",
+      "cinema": "Cine Passeio",
+      "endereco": "R. Riachuelo",
+      "bairro": "Centro",
+      "horario": "17:10",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87778992&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=josephine-fragmentos-de-um-crime"
     },
     {
       "filme": "Tudo Pode Ser Visto",
@@ -248,11 +321,41 @@
       "endereco": "R. Riachuelo",
       "bairro": "Centro",
       "horario": "18:45",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87689836&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87689779&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1670",
+      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
+      "endereco": "Rua Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "14:10",
+      "data": "2026-12-02",
+      "sala": "Sala 02",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809541&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1670",
+      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
+      "endereco": "Rua Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "17:20",
+      "data": "2026-12-02",
+      "sala": "Sala 02",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809552&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -263,11 +366,26 @@
       "endereco": "Rua Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 02",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87809559&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809536&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "1670",
+      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
+      "endereco": "Rua Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "16:40",
+      "data": "2026-12-02",
+      "sala": "Sala 03",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809563&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -278,11 +396,26 @@
       "endereco": "Rua Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 03",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87809534&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809549&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "1670",
+      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
+      "endereco": "Rua Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "14:10",
+      "data": "2026-12-02",
+      "sala": "Sala 03",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809561&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Pecadora",
@@ -293,11 +426,11 @@
       "endereco": "Rua Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 03",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87809550&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809529&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -308,11 +441,26 @@
       "endereco": "Rua Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "21:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 01",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87809540&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809533&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1670",
+      "cinema": "Cineflix Park Boulevard Curitiba (CWB)",
+      "endereco": "Rua Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "16:20",
+      "data": "2026-12-02",
+      "sala": "Sala 01",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809551&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -323,11 +471,26 @@
       "endereco": "Rua Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "18:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 01",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87809556&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87809543&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1677",
+      "cinema": "Cineflix Shopping Curitiba (CWC) ",
+      "endereco": "Rua Brigadeiro Franco",
+      "bairro": "Centro",
+      "horario": "14:50",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812773&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -338,11 +501,41 @@
       "endereco": "Rua Brigadeiro Franco",
       "bairro": "Centro",
       "horario": "21:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87812772&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812757&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1677",
+      "cinema": "Cineflix Shopping Curitiba (CWC) ",
+      "endereco": "Rua Brigadeiro Franco",
+      "bairro": "Centro",
+      "horario": "18:00",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812775&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "1677",
+      "cinema": "Cineflix Shopping Curitiba (CWC) ",
+      "endereco": "Rua Brigadeiro Franco",
+      "bairro": "Centro",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812767&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -353,11 +546,11 @@
       "endereco": "Rua Brigadeiro Franco",
       "bairro": "Centro",
       "horario": "19:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87812760&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812776&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -368,11 +561,11 @@
       "endereco": "Rua Brigadeiro Franco",
       "bairro": "Centro",
       "horario": "21:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87812763&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812758&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Pecadora",
@@ -383,11 +576,41 @@
       "endereco": "Rua Brigadeiro Franco",
       "bairro": "Centro",
       "horario": "21:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87812755&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812766&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Eu Sou O Rocky",
+      "filme_id": "32254",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "cinema_id": "1677",
+      "cinema": "Cineflix Shopping Curitiba (CWC) ",
+      "endereco": "Rua Brigadeiro Franco",
+      "bairro": "Centro",
+      "horario": "14:20",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812768&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1677",
+      "cinema": "Cineflix Shopping Curitiba (CWC) ",
+      "endereco": "Rua Brigadeiro Franco",
+      "bairro": "Centro",
+      "horario": "16:20",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812759&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -398,11 +621,26 @@
       "endereco": "Rua Brigadeiro Franco",
       "bairro": "Centro",
       "horario": "18:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87812769&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87812764&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "15:40",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754671&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -413,11 +651,26 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "19:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754544&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754675&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754610&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -428,11 +681,11 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754651&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754603&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -443,11 +696,41 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "22:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "XD, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754545&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754645&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "14:30",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754549&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "18:00",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754587&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -458,11 +741,26 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "21:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 6",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754665&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754609&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "16:20",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754555&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -473,11 +771,26 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "18:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754648&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754588&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "17:40",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754646&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -488,11 +801,26 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "20:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754578&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754608&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "15:00",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754652&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Pecadora",
@@ -503,11 +831,11 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "22:35",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754563&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754593&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Ebenezer E Os Fantasmas Do Natal",
@@ -518,11 +846,11 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "22:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754607&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754585&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -533,11 +861,11 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "21:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754592&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754627&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -548,11 +876,41 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "20:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87754602&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754604&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "14:40",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754546&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "17:20",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754622&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -563,11 +921,26 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "20:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "3D, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87755974&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87756192&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "16:40",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "3D, XD, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87756149&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -578,11 +951,56 @@
       "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
       "bairro": "Mossungue",
       "horario": "19:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "XD, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87756150&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87756065&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "15:50",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754550&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "193",
+      "cinema": "Cinemark Barigui",
+      "endereco": "R. Prof. Pedro Viriato Parigot de Souza",
+      "bairro": "Mossungue",
+      "horario": "18:20",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87754623&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "17:20",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767745&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -593,11 +1011,41 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "20:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767738&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767721&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "14:15",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767720&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "18:00",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87768092&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -608,11 +1056,26 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767727&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87768097&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "15:40",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767737&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -623,11 +1086,11 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767714&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767729&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -638,11 +1101,41 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "22:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "XD, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767723&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767704&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "14:40",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767705&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "17:10",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767713&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -653,11 +1146,11 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "19:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767722&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767694&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -668,11 +1161,11 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "22:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767726&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767740&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Ebenezer E Os Fantasmas Do Natal",
@@ -683,11 +1176,26 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "22:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767677&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767710&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
+    },
+    {
+      "filme": "Eu Sou O Rocky",
+      "filme_id": "32254",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "15:30",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767702&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -698,11 +1206,11 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "21:55",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767678&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767703&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -713,11 +1221,26 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "21:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767692&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767719&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "16:00",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "3D, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767728&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -728,11 +1251,56 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "18:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767676&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767718&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "15:10",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767715&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "17:50",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767732&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "14:25",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "XD, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767742&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -743,11 +1311,41 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "19:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "XD, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87767686&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767711&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "16:55",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "3D, XD, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767741&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Tudo Pode Ser Visto",
+      "filme_id": "34336",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/tudo-pode-ser-visto/82b70eb3-082e-4f6e-9bca-2a845a83865c.webp",
+      "cinema_id": "285",
+      "cinema": "Cinemark Mueller",
+      "endereco": "Av. Candido de Abreu",
+      "bairro": "Centro",
+      "horario": "18:20",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87767693&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
     },
     {
       "filme": "Tudo Pode Ser Visto",
@@ -758,11 +1356,41 @@
       "endereco": "Av. Candido de Abreu",
       "bairro": "Centro",
       "horario": "20:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 6",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87769182&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87769206&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
+    },
+    {
+      "filme": "100 Dias",
+      "filme_id": "30636",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/100-dias/566367c3-5e8b-4330-b1c9-57cf7faca732.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "16:15",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87794573&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=100-dias"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "14:05",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797224&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -773,11 +1401,11 @@
       "endereco": "Rua Cel. Dulcídio",
       "bairro": "Batel",
       "horario": "18:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87797208&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797221&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -788,11 +1416,11 @@
       "endereco": "Rua Cel. Dulcídio",
       "bairro": "Batel",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87797227&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797216&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -803,11 +1431,56 @@
       "endereco": "Rua Cel. Dulcídio",
       "bairro": "Batel",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87794570&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87794577&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "14:05",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797214&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "16:10",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797223&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "18:10",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797228&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -818,11 +1491,26 @@
       "endereco": "Rua Cel. Dulcídio",
       "bairro": "Batel",
       "horario": "20:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87797213&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797217&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Contos Paralelos",
+      "filme_id": "33252",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/contos-paralelos/9b090f0e-a16b-4f00-8ba3-e5be19faca6d.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "16:00",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87794579&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=contos-paralelos"
     },
     {
       "filme": "A Terra Do Meu Pai",
@@ -833,11 +1521,41 @@
       "endereco": "Rua Cel. Dulcídio",
       "bairro": "Batel",
       "horario": "18:25",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87794568&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-terra-do-meu-pai"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87794574&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-terra-do-meu-pai"
+    },
+    {
+      "filme": "Josephine - Fragmentos De Um Crime",
+      "filme_id": "34108",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/josephine-fragmentos-de-um-crime/5a470ea3-3696-4c58-8ba6-6bf9d3a3feba.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "18:20",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87794571&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=josephine-fragmentos-de-um-crime"
+    },
+    {
+      "filme": "O Ser Querido",
+      "filme_id": "34395",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/o-ser-querido/9587bab0-8a44-449d-b0a2-6aa86d9c23b5.webp",
+      "cinema_id": "1601",
+      "cinema": "Cineplex Batel",
+      "endereco": "Rua Cel. Dulcídio",
+      "bairro": "Batel",
+      "horario": "16:00",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797319&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-ser-querido"
     },
     {
       "filme": "O Ser Querido",
@@ -848,11 +1566,26 @@
       "endereco": "Rua Cel. Dulcídio",
       "bairro": "Batel",
       "horario": "20:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87797305&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-ser-querido"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87797306&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-ser-querido"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "15:00",
+      "data": "2026-12-02",
+      "sala": "Sala 02",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803963&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -863,11 +1596,26 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "21:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 02",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803943&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803869&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 06",
+      "tipo": "Laser, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803887&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -878,11 +1626,56 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "20:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 06",
       "tipo": "Laser, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803921&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804027&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "14:30",
+      "data": "2026-12-02",
+      "sala": "Sala 05",
+      "tipo": "Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804018&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "O Gatola Da Cartola",
+      "filme_id": "30406",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/o-gatola-da-cartola/a29a486b-7fef-4c08-96d8-986f3387838a.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "16:10",
+      "data": "2026-12-02",
+      "sala": "Sala 04",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803883&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-gatola-da-cartola"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "14:05",
+      "data": "2026-12-02",
+      "sala": "Sala 04",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803949&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -893,11 +1686,11 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "18:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 04",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803836&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803886&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -908,26 +1701,11 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "21:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 04",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803865&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
-    },
-    {
-      "filme": "Pecadora",
-      "filme_id": "31318",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
-      "cinema_id": "805",
-      "cinema": "Cineplus Jardim das Américas",
-      "endereco": "Av. Nossa Senhora de Lourdes",
-      "bairro": "Jardim das Américas",
-      "horario": "18:35",
-      "data": "2026-12-01",
-      "sala": "Sala 02",
-      "tipo": "Nacional",
-      "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87833165&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803882&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Ebenezer E Os Fantasmas Do Natal",
@@ -938,11 +1716,11 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "21:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 03",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803839&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804025&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -953,11 +1731,11 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 05",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803970&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803888&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -968,11 +1746,11 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 05",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803974&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803972&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "A Virada - Ignição Da Alma",
@@ -983,11 +1761,41 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "18:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 01",
       "tipo": "Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803960&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-virada-ignicao-da-alma"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804009&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-virada-ignicao-da-alma"
+    },
+    {
+      "filme": "O Bosque Selvagem",
+      "filme_id": "32814",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/o-bosque-selvagem/2d99712c-5378-4390-a2ad-942d17c03719.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "14:40",
+      "data": "2026-12-02",
+      "sala": "Sala 03",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803940&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-bosque-selvagem"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "16:30",
+      "data": "2026-12-02",
+      "sala": "Sala 01",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804026&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -998,11 +1806,11 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "21:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 01",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803951&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804023&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1013,11 +1821,71 @@
       "endereco": "Av. Nossa Senhora de Lourdes",
       "bairro": "Jardim das Américas",
       "horario": "19:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 03",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803973&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804058&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Yellow Cake",
+      "filme_id": "33231",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/yellow-cake/bbd403b0-9c1c-4450-be86-3f5791f98934.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "17:10",
+      "data": "2026-12-02",
+      "sala": "Sala 03",
+      "tipo": "Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803936&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=yellow-cake"
+    },
+    {
+      "filme": "Josephine - Fragmentos De Um Crime",
+      "filme_id": "34108",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/josephine-fragmentos-de-um-crime/5a470ea3-3696-4c58-8ba6-6bf9d3a3feba.webp",
+      "cinema_id": "805",
+      "cinema": "Cineplus Jardim das Américas",
+      "endereco": "Av. Nossa Senhora de Lourdes",
+      "bairro": "Jardim das Américas",
+      "horario": "16:45",
+      "data": "2026-12-02",
+      "sala": "Sala 05",
+      "tipo": "Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804012&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=josephine-fragmentos-de-um-crime"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1311",
+      "cinema": "Cineplus Xaxim",
+      "endereco": "R. Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "15:00",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Laser, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803844&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1311",
+      "cinema": "Cineplus Xaxim",
+      "endereco": "R. Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "18:00",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Laser, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803845&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1028,11 +1896,56 @@
       "endereco": "R. Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "21:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Laser, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803833&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803902&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "1311",
+      "cinema": "Cineplus Xaxim",
+      "endereco": "R. Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803998&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "O Gatola Da Cartola",
+      "filme_id": "30406",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/o-gatola-da-cartola/a29a486b-7fef-4c08-96d8-986f3387838a.webp",
+      "cinema_id": "1311",
+      "cinema": "Cineplus Xaxim",
+      "endereco": "R. Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "14:05",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803879&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-gatola-da-cartola"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "1311",
+      "cinema": "Cineplus Xaxim",
+      "endereco": "R. Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "16:40",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804176&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1043,11 +1956,11 @@
       "endereco": "R. Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803914&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803893&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1058,11 +1971,11 @@
       "endereco": "R. Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "21:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803827&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87804181&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Ebenezer E Os Fantasmas Do Natal",
@@ -1073,11 +1986,11 @@
       "endereco": "R. Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803829&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803856&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=ebenezer-e-os-fantasmas-do-natal"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1088,11 +2001,11 @@
       "endereco": "R. Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "21:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala  1",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803828&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803959&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "A Virada - Ignição Da Alma",
@@ -1103,11 +2016,41 @@
       "endereco": "R. Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "19:05",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803803&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-virada-ignicao-da-alma"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803934&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-virada-ignicao-da-alma"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1311",
+      "cinema": "Cineplus Xaxim",
+      "endereco": "R. Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "14:10",
+      "data": "2026-12-02",
+      "sala": "Sala  1",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803909&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1311",
+      "cinema": "Cineplus Xaxim",
+      "endereco": "R. Francisco Derosso",
+      "bairro": "Xaxim",
+      "horario": "16:30",
+      "data": "2026-12-02",
+      "sala": "Sala  1",
+      "tipo": "Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803855&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1118,11 +2061,26 @@
       "endereco": "R. Francisco Derosso",
       "bairro": "Xaxim",
       "horario": "18:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala  1",
       "tipo": "Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87803826&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87803933&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "16:40",
+      "data": "2026-12-02",
+      "sala": "Sala 2 - VIP Lounge ",
+      "tipo": "Normal, Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762572&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1133,11 +2091,26 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "20:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2 - VIP Lounge ",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87762490&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757196&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "15:20",
+      "data": "2026-12-02",
+      "sala": "Sala 4 - VIP",
+      "tipo": "Normal, Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757171&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1148,11 +2121,11 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "18:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4 - VIP",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87757484&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762597&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1163,11 +2136,26 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "22:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4 - VIP",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87757230&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762488&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "17:45",
+      "data": "2026-12-02",
+      "sala": "Sala 5 - VIP",
+      "tipo": "Normal, Vip, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757190&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1178,11 +2166,26 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "21:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5 - VIP",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87757494&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757495&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "16:05",
+      "data": "2026-12-02",
+      "sala": "Sala 7 - VIP Sala de arte",
+      "tipo": "Normal, Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757197&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1193,11 +2196,11 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7 - VIP Sala de arte",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87757229&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757184&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1208,11 +2211,26 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "21:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7 - VIP Sala de arte",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87757209&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762498&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "18:20",
+      "data": "2026-12-02",
+      "sala": "Sala 6 - VIP",
+      "tipo": "Normal, Vip, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757175&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Pecadora",
@@ -1223,11 +2241,41 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "21:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 6 - VIP",
       "tipo": "Normal, Vip, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87762621&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762556&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Eu Sou O Rocky",
+      "filme_id": "32254",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "14:40",
+      "data": "2026-12-02",
+      "sala": "Sala 1 - VIP Lounge",
+      "tipo": "Normal, Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762497&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Eu Sou O Rocky",
+      "filme_id": "32254",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "17:25",
+      "data": "2026-12-02",
+      "sala": "Sala 1 - VIP Lounge",
+      "tipo": "Normal, Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757490&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1238,11 +2286,41 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "20:35",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1 - VIP Lounge",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87762564&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762553&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "14:20",
+      "data": "2026-12-02",
+      "sala": "Sala 3 - VIP",
+      "tipo": "Normal, Vip, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757468&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 3 - VIP",
+      "tipo": "Normal, Vip, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762595&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1253,11 +2331,26 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "19:40",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3 - VIP",
       "tipo": "3D, Vip, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87757232&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762594&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "15:40",
+      "data": "2026-12-02",
+      "sala": "Sala 6 - VIP",
+      "tipo": "Normal, Vip, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87762491&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "O Intruso",
@@ -1268,11 +2361,26 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "22:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3 - VIP",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87762533&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-intruso"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757178&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-intruso"
+    },
+    {
+      "filme": "Tudo Pode Ser Visto",
+      "filme_id": "34336",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/tudo-pode-ser-visto/82b70eb3-082e-4f6e-9bca-2a845a83865c.webp",
+      "cinema_id": "1168",
+      "cinema": "Cinépolis Batel",
+      "endereco": "AV DO BATEL",
+      "bairro": "Batel",
+      "horario": "16:20",
+      "data": "2026-12-02",
+      "sala": "Sala 8 - VIP",
+      "tipo": "Normal, Vip, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87757168&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
     },
     {
       "filme": "Tudo Pode Ser Visto",
@@ -1283,11 +2391,41 @@
       "endereco": "AV DO BATEL",
       "bairro": "Batel",
       "horario": "20:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8 - VIP",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87704713&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87704781&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=tudo-pode-ser-visto"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "14:30",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Macro XE, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751166&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "18:00",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Macro XE, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751156&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1298,11 +2436,26 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Macro XE, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751149&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751165&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "17:30",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Vip, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751155&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1313,11 +2466,26 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "21:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751150&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751163&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "16:30",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751160&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1328,11 +2496,26 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "20:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751144&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751162&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "16:15",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751164&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
     },
     {
       "filme": "Os Farofeiros 3",
@@ -1343,11 +2526,41 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "21:45",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 6",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751158&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751159&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "14:15",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751151&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751167&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1358,11 +2571,11 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "19:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751140&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751169&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1373,11 +2586,11 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "22:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751145&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751161&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Pecadora",
@@ -1388,11 +2601,11 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "19:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751247&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751302&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Pecadora",
@@ -1403,11 +2616,26 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "22:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751310&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751314&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Eu Sou O Rocky",
+      "filme_id": "32254",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "16:00",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Vip, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751152&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1418,11 +2646,11 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751134&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751154&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1433,11 +2661,26 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "22:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Vip, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751139&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751168&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "15:45",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751287&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1448,11 +2691,11 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "18:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751267&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751244&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1463,11 +2706,11 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "21:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "3D, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751312&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751246&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1478,11 +2721,41 @@
       "endereco": "Av. Victor Ferreira do Amaral",
       "bairro": "Tarumã",
       "horario": "18:45",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 6",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87751201&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751313&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "16:45",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87751209&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "18:15",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760432&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1493,11 +2766,26 @@
       "endereco": "Av. Marechal Floriano Peixoto",
       "bairro": "Vila Hauer",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760154&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760520&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "17:15",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760452&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1508,11 +2796,56 @@
       "endereco": "Av. Marechal Floriano Peixoto",
       "bairro": "Vila Hauer",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760477&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760487&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "O Gatola Da Cartola",
+      "filme_id": "30406",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/o-gatola-da-cartola/a29a486b-7fef-4c08-96d8-986f3387838a.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "15:45",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760566&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-gatola-da-cartola"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "14:45",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760560&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760518&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1523,11 +2856,11 @@
       "endereco": "Av. Marechal Floriano Peixoto",
       "bairro": "Vila Hauer",
       "horario": "19:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760382&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760061&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1538,11 +2871,11 @@
       "endereco": "Av. Marechal Floriano Peixoto",
       "bairro": "Vila Hauer",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760359&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760453&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Pecadora",
@@ -1553,11 +2886,11 @@
       "endereco": "Av. Marechal Floriano Peixoto",
       "bairro": "Vila Hauer",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760447&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760133&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1568,11 +2901,11 @@
       "endereco": "Av. Marechal Floriano Peixoto",
       "bairro": "Vila Hauer",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760178&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760481&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1583,11 +2916,86 @@
       "endereco": "Av. Marechal Floriano Peixoto",
       "bairro": "Vila Hauer",
       "horario": "21:45",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760551&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760450&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "16:30",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760523&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "15:30",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760554&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "447",
+      "cinema": "Cinesystem Cidade - Curitiba",
+      "endereco": "Av. Marechal Floriano Peixoto",
+      "bairro": "Vila Hauer",
+      "horario": "18:00",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760035&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "15:00",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "CINEPIC, Dolby Atmos, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760312&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "18:15",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "CINEPIC, Dolby Atmos, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760363&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1598,11 +3006,26 @@
       "endereco": "R. Itacolomi",
       "bairro": "Portão",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "CINEPIC, Dolby Atmos, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760611&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760667&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "17:15",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760602&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1613,11 +3036,41 @@
       "endereco": "R. Itacolomi",
       "bairro": "Portão",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760511&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760371&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "14:45",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760733&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760205&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1628,11 +3081,11 @@
       "endereco": "R. Itacolomi",
       "bairro": "Portão",
       "horario": "19:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760772&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760116&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1643,11 +3096,11 @@
       "endereco": "R. Itacolomi",
       "bairro": "Portão",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760582&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760519&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Pecadora",
@@ -1658,11 +3111,11 @@
       "endereco": "R. Itacolomi",
       "bairro": "Portão",
       "horario": "20:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760632&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760617&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1673,11 +3126,11 @@
       "endereco": "R. Itacolomi",
       "bairro": "Portão",
       "horario": "21:45",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760780&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760720&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "O Bosque Selvagem",
@@ -1688,11 +3141,71 @@
       "endereco": "R. Itacolomi",
       "bairro": "Portão",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87760322&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-bosque-selvagem"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760644&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-bosque-selvagem"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "16:30",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760369&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "15:30",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760694&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "448",
+      "cinema": "Cinesystem Ventura - Curitiba",
+      "endereco": "R. Itacolomi",
+      "bairro": "Portão",
+      "horario": "18:00",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87760501&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "As Novas Desventuras De Cliff Booth",
+      "filme_id": "34399",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/as-novas-desventuras-de-cliff-booth/be9a6875-005c-4a97-abca-0ab13420ffc7.webp",
+      "cinema_id": "795",
+      "cinema": "IMAX Shopping Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "16:20",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "IMAX, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87741314&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=as-novas-desventuras-de-cliff-booth"
     },
     {
       "filme": "As Novas Desventuras De Cliff Booth",
@@ -1703,11 +3216,11 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "19:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "IMAX, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87741331&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=as-novas-desventuras-de-cliff-booth"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87741329&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=as-novas-desventuras-de-cliff-booth"
     },
     {
       "filme": "As Novas Desventuras De Cliff Booth",
@@ -1718,41 +3231,26 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "22:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "IMAX, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87741328&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=as-novas-desventuras-de-cliff-booth"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87741330&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=as-novas-desventuras-de-cliff-booth"
     },
     {
-      "filme": "A Escolha Perfeita 2",
-      "filme_id": "11021",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/a-escolha-perfeita-2/747c8749-ef8d-4b95-affd-424a33996176.webp",
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
       "cinema_id": "155",
       "cinema": "UCI Estação",
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
-      "horario": "18:55",
-      "data": "2026-12-01",
-      "sala": "Sala 8",
-      "tipo": "Normal, Legendado",
+      "horario": "17:10",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87813882&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-escolha-perfeita-2"
-    },
-    {
-      "filme": "Spartacus",
-      "filme_id": "1819",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/spartacus/e206efd3-4391-49c5-82af-09cf8c0af957.webp",
-      "cinema_id": "155",
-      "cinema": "UCI Estação",
-      "endereco": "R. Sete de Setembro",
-      "bairro": "Centro",
-      "horario": "19:50",
-      "data": "2026-12-01",
-      "sala": "Sala 4",
-      "tipo": "Normal, Legendado",
-      "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87813881&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=spartacus"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777682&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1763,11 +3261,41 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "20:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 1",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777659&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777667&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "15:00",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777625&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "18:10",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777653&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1778,26 +3306,101 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "21:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777765&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777920&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
-      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
-      "filme_id": "29919",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
       "cinema_id": "155",
       "cinema": "UCI Estação",
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
-      "horario": "20:45",
-      "data": "2026-12-01",
+      "horario": "14:40",
+      "data": "2026-12-02",
       "sala": "Sala 6",
-      "tipo": "Normal, Dublado",
+      "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777679&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866883&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "17:05",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866981&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "19:35",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866886&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "22:00",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866878&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "14:20",
+      "data": "2026-12-02",
+      "sala": "Sala 9",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777935&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "16:35",
+      "data": "2026-12-02",
+      "sala": "Sala 9",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866923&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
     },
     {
       "filme": "Os Farofeiros 3",
@@ -1808,11 +3411,41 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "18:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 9",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777687&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777690&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "21:05",
+      "data": "2026-12-02",
+      "sala": "Sala 9",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866858&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "14:40",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777623&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1823,11 +3456,11 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "19:10",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777675&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777628&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1838,11 +3471,11 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "21:25",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 2",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777693&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777617&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -1852,12 +3485,117 @@
       "cinema": "UCI Estação",
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
-      "horario": "21:05",
-      "data": "2026-12-01",
-      "sala": "Sala 9",
-      "tipo": "Normal, Dublado",
+      "horario": "16:55",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Legendado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777673&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777933&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "14:10",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866877&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "16:40",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87867099&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "19:10",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866859&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "21:35",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87866864&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "14:15",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777657&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "16:50",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777757&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "19:15",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777665&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Pecadora",
@@ -1868,11 +3606,11 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "21:45",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87813960&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777660&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1882,12 +3620,12 @@
       "cinema": "UCI Estação",
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
-      "horario": "19:20",
-      "data": "2026-12-01",
+      "horario": "16:45",
+      "data": "2026-12-02",
       "sala": "Sala 7",
-      "tipo": "Normal, Legendado",
+      "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777652&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777946&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
     },
     {
       "filme": "Eu Sou O Rocky",
@@ -1898,11 +3636,41 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "22:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777781&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777943&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "Eu Sou O Rocky",
+      "filme_id": "32254",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "19:20",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777923&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+    },
+    {
+      "filme": "A Virada - Ignição Da Alma",
+      "filme_id": "32656",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/a-virada-ignicao-da-alma/0345f955-c89c-4456-b839-ed3af5d4289f.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "16:25",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777678&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-virada-ignicao-da-alma"
     },
     {
       "filme": "A Virada - Ignição Da Alma",
@@ -1913,11 +3681,41 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "21:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777651&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-virada-ignicao-da-alma"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777670&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=a-virada-ignicao-da-alma"
+    },
+    {
+      "filme": "O Bosque Selvagem",
+      "filme_id": "32814",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/o-bosque-selvagem/2d99712c-5378-4390-a2ad-942d17c03719.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "14:05",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777635&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-bosque-selvagem"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "14:45",
+      "data": "2026-12-02",
+      "sala": "Sala 10",
+      "tipo": "3D, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777774&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1928,11 +3726,26 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "19:25",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 10",
       "tipo": "3D, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777661&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777638&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "17:05",
+      "data": "2026-12-02",
+      "sala": "Sala 10",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777763&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1943,11 +3756,26 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "21:45",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 10",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777610&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777937&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+    },
+    {
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
+      "cinema_id": "155",
+      "cinema": "UCI Estação",
+      "endereco": "R. Sete de Setembro",
+      "bairro": "Centro",
+      "horario": "14:10",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777664&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -1958,11 +3786,11 @@
       "endereco": "R. Sete de Setembro",
       "bairro": "Centro",
       "horario": "19:00",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87777615&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87777632&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1972,12 +3800,12 @@
       "cinema": "UCI Palladium",
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
-      "horario": "21:20",
-      "data": "2026-12-01",
-      "sala": "Sala 1",
-      "tipo": "Normal, Dublado",
+      "horario": "14:30",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "XPLUS, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87788434&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787144&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -1988,11 +3816,41 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "20:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 3",
       "tipo": "XPLUS, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787243&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787339&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "17:40",
+      "data": "2026-12-02",
+      "sala": "Sala 3",
+      "tipo": "XPLUS, Legendado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787120&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "14:15",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787262&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -2003,11 +3861,26 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "19:50",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 6",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787155&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787186&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Jogos Vorazes: Amanhecer Na Colheita",
+      "filme_id": "29919",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/jogos-vorazes-amanhecer-na-colheita/e2aa2ec6-035a-41bf-834a-389a9dd01f4b.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "17:10",
+      "data": "2026-12-02",
+      "sala": "Sala 7",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787184&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
     },
     {
       "filme": "Jogos Vorazes: Amanhecer Na Colheita",
@@ -2018,11 +3891,146 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "20:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 7",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787175&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787244&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=jogos-vorazes-amanhecer-na-colheita"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "14:20",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87857466&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87857420&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "19:40",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87857395&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "22:10",
+      "data": "2026-12-02",
+      "sala": "Sala 1",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87857413&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "16:40",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87856931&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "19:20",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87856938&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Os Farofeiros 3",
+      "filme_id": "30202",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/os-farofeiros-3/36c1b0fa-425a-456b-803f-c43906152ffe.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "22:00",
+      "data": "2026-12-02",
+      "sala": "Sala 2",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87856982&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=os-farofeiros-3"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "14:40",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787253&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Entrando Numa Grande Fria",
+      "filme_id": "30651",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/entrando-numa-grande-fria/af61855d-32f9-4064-94d9-f05d9f82224e.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "17:00",
+      "data": "2026-12-02",
+      "sala": "Sala 4",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787233&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -2033,11 +4041,11 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "19:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787086&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787263&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
     },
     {
       "filme": "Entrando Numa Grande Fria",
@@ -2048,11 +4056,56 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "21:30",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 4",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787101&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787266&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=entrando-numa-grande-fria"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "17:25",
+      "data": "2026-12-02",
+      "sala": "Sala 6",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787089&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "14:35",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787182&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+    },
+    {
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
+      "cinema_id": "767",
+      "cinema": "UCI Palladium",
+      "endereco": "Av. Presidente Kennedy",
+      "bairro": "Portão",
+      "horario": "17:05",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Nacional",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87856989&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
       "filme": "Pecadora",
@@ -2063,41 +4116,41 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "19:20",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 8",
       "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787183&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787230&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
-      "filme": "Eu Sou O Rocky",
-      "filme_id": "32254",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "filme": "Pecadora",
+      "filme_id": "31318",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/pecadora/a2e540e3-0f47-4fc9-98ef-3e6fa1d362b4.webp",
       "cinema_id": "767",
       "cinema": "UCI Palladium",
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
-      "horario": "19:20",
-      "data": "2026-12-01",
-      "sala": "Sala 2",
-      "tipo": "Normal, Dublado",
+      "horario": "21:50",
+      "data": "2026-12-02",
+      "sala": "Sala 8",
+      "tipo": "Normal, Nacional",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787097&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87856947&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=pecadora"
     },
     {
-      "filme": "Eu Sou O Rocky",
-      "filme_id": "32254",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp",
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
       "cinema_id": "767",
       "cinema": "UCI Palladium",
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
-      "horario": "22:00",
-      "data": "2026-12-01",
-      "sala": "Sala 2",
+      "horario": "14:15",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787154&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=eu-sou-o-rocky"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787254&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -2108,11 +4161,11 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "18:55",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787168&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787157&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
       "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
@@ -2123,26 +4176,26 @@
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
       "horario": "21:15",
-      "data": "2026-12-01",
+      "data": "2026-12-02",
       "sala": "Sala 5",
       "tipo": "Normal, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87787166&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787239&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     },
     {
-      "filme": "O Intruso",
-      "filme_id": "34023",
-      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/o-intruso/c3911bb5-2197-48d6-8e6c-3a058e0d759c.webp",
+      "filme": "Enfeitiçadas: Bem-Vindos A Hexe",
+      "filme_id": "32983",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/enfeiticadas-bem-vindos-a-hexe/32420f84-f27f-486e-88f0-2f9ce20e2b56.webp",
       "cinema_id": "767",
       "cinema": "UCI Palladium",
       "endereco": "Av. Presidente Kennedy",
       "bairro": "Portão",
-      "horario": "21:50",
-      "data": "2026-12-01",
-      "sala": "Sala 8",
-      "tipo": "Normal, Legendado",
+      "horario": "16:35",
+      "data": "2026-12-02",
+      "sala": "Sala 5",
+      "tipo": "3D, Dublado",
       "idioma": "",
-      "url_compra": "https://checkout.ingresso.com/?sessionId=87788032&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-intruso"
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87787202&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=enfeiticadas-bem-vindos-a-hexe"
     }
   ]
 }
