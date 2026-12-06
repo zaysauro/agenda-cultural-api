@@ -2,7 +2,7 @@
   "source": "ingresso.com",
   "cidade": "Curitiba",
   "cidade_id": "18",
-  "gerado_em": "2026-12-06T00:20:27.401815+00:00",
+  "gerado_em": "2026-12-06T07:54:09.327119+00:00",
   "data_sessoes": "2026-12-06",
   "filmes_em_cartaz": [
     {
@@ -3131,6 +3131,36 @@
       "tipo": "Normal, Dublado",
       "idioma": "",
       "url_compra": "https://checkout.ingresso.com/?sessionId=87688284&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=o-nascimento-de-cristo-zero-d-c"
+    },
+    {
+      "filme": "Psicopata Vitoriana",
+      "filme_id": "32252",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/psicopata-vitoriana/9ca02ec4-4c26-4679-896f-9d337e407866.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "15:45",
+      "data": "2026-12-06",
+      "sala": "Sala 8",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87887333&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=psicopata-vitoriana"
+    },
+    {
+      "filme": "Psicopata Vitoriana",
+      "filme_id": "32252",
+      "poster": "https://ingresso-a.akamaihd.net/prd/img/movie/psicopata-vitoriana/9ca02ec4-4c26-4679-896f-9d337e407866.webp",
+      "cinema_id": "1529",
+      "cinema": "Cinépolis Jockey Plaza Curitiba",
+      "endereco": "Av. Victor Ferreira do Amaral",
+      "bairro": "Tarumã",
+      "horario": "21:00",
+      "data": "2026-12-06",
+      "sala": "Sala 8",
+      "tipo": "Normal, Dublado",
+      "idioma": "",
+      "url_compra": "https://checkout.ingresso.com/?sessionId=87887302&partnership=ingresso.com&ing_source=api&ing_medium=link-checkout&ing_campaign=ingresso.com&ing_content=psicopata-vitoriana"
     },
     {
       "filme": "Eu Sou O Rocky",
